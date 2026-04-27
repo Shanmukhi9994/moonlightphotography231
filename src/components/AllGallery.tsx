@@ -38,7 +38,7 @@ export default function AllGallery() {
             slidesPerView={'auto'}
             loop={true}
             speed={600}
-            autoplay={{ delay: 1500, disableOnInteraction: false }}
+            autoplay={{ delay: 700, disableOnInteraction: false }}
             cardsEffect={{ slideShadows: false, rotate: true, perSlideOffset: 12 }}
             modules={[EffectCards, Autoplay]}
             className="w-[260px] sm:w-[300px] md:w-[340px] lg:w-[400px] !py-8"

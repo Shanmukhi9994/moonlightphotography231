@@ -33,12 +33,12 @@ export default function Footer() {
   <p className="text-gray-400 text-sm font-light tracking-wide">
     Developed by{" "}
     <a 
-      href="https://instagram.com/risewithshannu" 
+      href="https://instagram.com/shannu_webdesigner" 
       target="_blank" 
       rel="noopener noreferrer"
       className="text-pink-500 hover:text-pink-400 underline"
     >
-      @risewithshannu
+      @shannu_webdesigner
     </a>{" "}
     | Contact 9347639994
   </p>

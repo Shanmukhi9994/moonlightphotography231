@@ -1,0 +1,18 @@
+
+> vite-react-typescript-starter@0.0.0 build
+> vite build
+
+[36mvite v5.4.8 [32mbuilding for production...[36m[39m
+transforming...
+Browserslist: caniuse-lite is outdated. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+[32m✓[39m 42 modules transformed.
+[31mx[39m Build failed in 2.13s
+[31merror during build:
+[31mCould not resolve "../pics/3.jpeg" from "src/components/Gallery.tsx"[31m
+file: [36mC:/React/Photography/MOONLIGHT/project/src/components/Gallery.tsx[31m
+    at getRollupError (file:///C:/React/Photography/MOONLIGHT/project/node_modules/rollup/dist/es/shared/parseAst.js:395:41)
+    at error (file:///C:/React/Photography/MOONLIGHT/project/node_modules/rollup/dist/es/shared/parseAst.js:391:42)
+    at ModuleLoader.handleInvalidResolvedId (file:///C:/React/Photography/MOONLIGHT/project/node_modules/rollup/dist/es/shared/node-entry.js:20006:24)
+    at file:///C:/React/Photography/MOONLIGHT/project/node_modules/rollup/dist/es/shared/node-entry.js:19966:26[39m

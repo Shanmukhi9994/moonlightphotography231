@@ -12,6 +12,10 @@ import preVideo from "../pics/pre.mp4";
 import weVideo from "../pics/wed.mp4";
 import pre1Video from "../pics/pre1.mp4";
 import wed1Video from "../pics/wed1.mp4";
+import l1 from "../pics/1.png";
+import l2 from "../pics/2.png";
+import l3 from "../pics/3.png";
+import l4 from "../pics/4.png";
 import w1 from "../pics/w1.webp";
 import w2 from "../pics/w2.webp";
 import w3 from "../pics/w3.webp";
@@ -35,6 +39,13 @@ import a3 from "../pics/a3.webp";
 import a4 from "../pics/a4.webp";
 import a5 from "../pics/a5.webp";
 import a6 from "../pics/a6.webp";
+import ph1 from "../pics/ph1.png";
+import ph2 from "../pics/ph2.png";
+import ph3 from "../pics/ph3.png";
+import ph4 from "../pics/ph4.png";
+import ph5 from "../pics/ph5.png";
+import ph6 from "../pics/ph6.png";
+import ph7 from "../pics/ph7.png";
 
 interface Photo {
   id: number | string;
@@ -44,33 +55,51 @@ interface Photo {
   type?: 'image' | 'video';
   subCategory?: string;
 }
-
 export const photos: Photo[] = [
-  { id: 1, url: w1, category: 'weddings', type: 'image', subCategory: 'bride' },
-  { id: 5, url: w5, category: 'weddings', type: 'image', subCategory: 'groom' },
-  { id: 2, url: w2, category: 'weddings', type: 'image', subCategory: 'bride' },
-  { id: 6, url: w6, category: 'weddings', type: 'image', subCategory: 'bride' },
-  { id: 3, url: w3, category: 'weddings', type: 'image', subCategory: 'groom' },
-  { id: 4, url: w4, category: 'weddings', type: 'image', subCategory: 'pre-wedding' },
-  { id: 9, url: p3, category: 'photoshoots', type: 'image' },
-  { id: 7, url: p1, category: 'photoshoots', type: 'image' },
-  { id: 11, url: p5, category: 'photoshoots', type: 'image' },
-  { id: 10, url: p4, category: 'photoshoots', type: 'image' },
-  { id: 8, url: p2, category: 'photoshoots', type: 'image' },
-  { id: 15, url: c3, category: 'candids', type: 'image' },
-  { id: 14, url: c2, category: 'candids', type: 'image' },
-  { id: 18, url: c6, category: 'candids', type: 'image' },
-  { id: 16, url: c4, category: 'candids', type: 'image' },
-  { id: 17, url: c5, category: 'candids', type: 'image' },
-  { id: 13, url: c1, category: 'candids', type: 'image' },
-  { id: 19, url: a1, category: 'cinevibes', type: 'image' },
-  { id: 21, url: a3, category: 'cinevibes', type: 'image' },
-  { id: 24, url: a6, category: 'cinevibes', type: 'image' },
-  { id: 20, url: a2, category: 'cinevibes', type: 'image' },
-  { id: 22, url: a4, category: 'cinevibes', type: 'image' },
-  { id: 23, url: a5, category: 'cinevibes', type: 'image' },
-];
+  // 🔥 Latest Engagement Pics (NEW TOP)
+  { id: 1, url: l1, category: 'weddings', type: 'image', subCategory: 'engagement' },
+  { id: 2, url: l2, category: 'weddings', type: 'image', subCategory: 'engagement' },
+  { id: 3, url: l3, category: 'weddings', type: 'image', subCategory: 'engagement' },
+  { id: 4, url: l4, category: 'weddings', type: 'image', subCategory: 'engagement' },
 
+  // 👉 Existing wedding photos (ids shifted)
+  { id: 5, url: w1, category: 'weddings', type: 'image', subCategory: 'bride' },
+  { id: 6, url: w5, category: 'weddings', type: 'image', subCategory: 'groom' },
+  { id: 7, url: w2, category: 'weddings', type: 'image', subCategory: 'bride' },
+  { id: 8, url: w6, category: 'weddings', type: 'image', subCategory: 'bride' },
+  { id: 9, url: w3, category: 'weddings', type: 'image', subCategory: 'groom' },
+  { id: 10, url: w4, category: 'weddings', type: 'image', subCategory: 'pre-wedding' },
+  { id: 'ph1', url: ph1, category: 'weddings', type: 'image', subCategory: 'pre-wedding' },
+  { id: 'ph2', url: ph2, category: 'weddings', type: 'image', subCategory: 'pre-wedding' },
+  { id: 'ph3', url: ph3, category: 'weddings', type: 'image', subCategory: 'pre-wedding' },
+  { id: 'ph4', url: ph4, category: 'weddings', type: 'image', subCategory: 'pre-wedding' },
+  { id: 'ph5', url: ph5, category: 'weddings', type: 'image', subCategory: 'pre-wedding' },
+  { id: 'ph6', url: ph6, category: 'weddings', type: 'image', subCategory: 'pre-wedding' },
+  { id: 'ph7', url: ph7, category: 'weddings', type: 'image', subCategory: 'pre-wedding' },
+
+  // 👉 Photoshoots
+  { id: 11, url: p3, category: 'photoshoots', type: 'image' },
+  { id: 12, url: p1, category: 'photoshoots', type: 'image' },
+  { id: 13, url: p5, category: 'photoshoots', type: 'image' },
+  { id: 14, url: p4, category: 'photoshoots', type: 'image' },
+  { id: 15, url: p2, category: 'photoshoots', type: 'image' },
+
+  // 👉 Candids
+  { id: 16, url: c3, category: 'candids', type: 'image' },
+  { id: 17, url: c2, category: 'candids', type: 'image' },
+  { id: 18, url: c6, category: 'candids', type: 'image' },
+  { id: 19, url: c4, category: 'candids', type: 'image' },
+  { id: 20, url: c5, category: 'candids', type: 'image' },
+  { id: 21, url: c1, category: 'candids', type: 'image' },
+
+  // 👉 Cine Vibes
+  { id: 22, url: a1, category: 'cinevibes', type: 'image' },
+  { id: 23, url: a3, category: 'cinevibes', type: 'image' },
+  { id: 24, url: a6, category: 'cinevibes', type: 'image' },
+  { id: 25, url: a2, category: 'cinevibes', type: 'image' },
+  { id: 26, url: a4, category: 'cinevibes', type: 'image' },
+  { id: 27, url: a5, category: 'cinevibes', type: 'image' },
+];
 export const galleryVideos: Photo[] = [
   // Weddings (4)
   { id: 'w-vid-1', url: preVideo, category: 'weddings', type: 'video' },
@@ -131,6 +160,7 @@ export default function Gallery({ activeCategory, setActiveCategory }: GalleryPr
     { id: 'pre-wedding', label: 'Pre Wedding' },
     { id: 'bride', label: 'Bride' },
     { id: 'groom', label: 'Groom' },
+    { id: 'engagement', label: 'Engagement' },
   ];
 
   let filteredPhotos = [...photos];
@@ -172,8 +202,8 @@ export default function Gallery({ activeCategory, setActiveCategory }: GalleryPr
                 if (category.id !== 'weddings') setActiveSubCategory('all-weddings');
               }}
               className={`px-8 py-2.5 rounded-full font-sans tracking-wide transition-all duration-300 text-sm ${activeCategory === category.id
-                  ? 'bg-luxury-brown text-white dark:bg-neon-purple dark:text-slate-900 shadow-md'
-                  : 'bg-transparent border border-luxury-brown/20 text-luxury-brown hover:bg-luxury-brown/5 dark:border-neon-purple/30 dark:text-neon-purple dark:hover:bg-neon-purple/10'
+                ? 'bg-luxury-brown text-white dark:bg-neon-purple dark:text-slate-900 shadow-md'
+                : 'bg-transparent border border-luxury-brown/20 text-luxury-brown hover:bg-luxury-brown/5 dark:border-neon-purple/30 dark:text-neon-purple dark:hover:bg-neon-purple/10'
                 }`}
             >
               {category.label}
@@ -195,8 +225,8 @@ export default function Gallery({ activeCategory, setActiveCategory }: GalleryPr
                   key={subCat.id}
                   onClick={() => setActiveSubCategory(subCat.id)}
                   className={`px-6 py-2 rounded-full font-sans tracking-wide transition-all duration-300 text-xs ${activeSubCategory === subCat.id
-                      ? 'bg-luxury-brown/80 text-white dark:bg-neon-purple/80 dark:text-slate-900 shadow-sm'
-                      : 'bg-transparent border border-luxury-brown/10 text-luxury-brown/80 hover:bg-luxury-brown/5 dark:border-neon-purple/20 dark:text-neon-purple/80 dark:hover:bg-neon-purple/10'
+                    ? 'bg-luxury-brown/80 text-white dark:bg-neon-purple/80 dark:text-slate-900 shadow-sm'
+                    : 'bg-transparent border border-luxury-brown/10 text-luxury-brown/80 hover:bg-luxury-brown/5 dark:border-neon-purple/20 dark:text-neon-purple/80 dark:hover:bg-neon-purple/10'
                     }`}
                 >
                   {subCat.label}
@@ -215,24 +245,24 @@ export default function Gallery({ activeCategory, setActiveCategory }: GalleryPr
               exit={{ opacity: 0, y: -20 }}
               transition={{ duration: 0.5 }}
             >
-                <motion.div layout className="columns-1 sm:columns-2 lg:columns-3 gap-4 sm:gap-6 pb-10 space-y-4 sm:space-y-6">
-                  {filteredPhotos.map((photo, i) => {
-                    const currentShape = photoShapeClasses[i % photoShapeClasses.length];
-                    return (
-                      <motion.div
-                        layout
-                        initial={{ opacity: 0, scale: 0.8 }}
-                        animate={{ opacity: 1, scale: 1 }}
-                        transition={{ duration: 0.8, delay: i * 0.1 }}
-                        key={photo.id}
-                        onClick={() => setSelectedPhoto(photo)}
-                        className={`group relative break-inside-avoid w-full ${currentShape} overflow-hidden cursor-pointer bg-slate-200 dark:bg-slate-800 rounded-3xl shadow-lg hover:shadow-2xl transition-all duration-500`}
-                      >
-                        <img src={photo.url} alt={photo.category} className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" />
-                      </motion.div>
-                    );
-                  })}
-                </motion.div>
+              <motion.div layout className="columns-1 sm:columns-2 lg:columns-3 gap-4 sm:gap-6 pb-10 space-y-4 sm:space-y-6">
+                {filteredPhotos.map((photo, i) => {
+                  const currentShape = photoShapeClasses[i % photoShapeClasses.length];
+                  return (
+                    <motion.div
+                      layout
+                      initial={{ opacity: 0, scale: 0.8 }}
+                      animate={{ opacity: 1, scale: 1 }}
+                      transition={{ duration: 0.8, delay: i * 0.1 }}
+                      key={photo.id}
+                      onClick={() => setSelectedPhoto(photo)}
+                      className={`group relative break-inside-avoid w-full ${currentShape} overflow-hidden cursor-pointer bg-slate-200 dark:bg-slate-800 rounded-3xl shadow-lg hover:shadow-2xl transition-all duration-500`}
+                    >
+                      <img src={photo.url} alt={photo.category} className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" />
+                    </motion.div>
+                  );
+                })}
+              </motion.div>
             </motion.div>
           </AnimatePresence>
 
@@ -290,9 +320,12 @@ export default function Gallery({ activeCategory, setActiveCategory }: GalleryPr
           viewport={{ once: true }}
           className="text-center mt-8"
         >
-        
+
         </motion.div>
       </div>
+
+
+
 
       {/* Lightbox Modal */}
       <AnimatePresence>
